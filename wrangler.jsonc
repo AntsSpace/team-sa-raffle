@@ -1,0 +1,7 @@
+{
+  // Static site served by Cloudflare Workers (moved from Vercel, Dec 2026).
+  "name": "team-sa-raffle",
+  "compatibility_date": "2026-11-29",
+  "assets": { "directory": "." },
+  "workers_dev": true
+}
